@@ -1,14 +1,30 @@
-## <img width="50px" src="https://raw.githubusercontent.com/ms314006/ms314006/basic/resource/gqsm.png" />Lee Meng Chieh (Base in Boston)
+# Meng Chieh Lee
 
-Hi, I'm Lee, a C# .NET Python back-end Developer for web and IaaS services, familiar with the VMware platform.
+Senior Software Engineer — backend systems, cloud automation, and identity/security infrastructure.
 
-## 🤓 My values
-Senior Software Engineer at eASPNet data center with over seven years of experience in C# .NET Python software development. Led the company team in developing CI/CD procedures for producing robust and easily maintained code. My main focus is on automatic IaaS environment deployment, monitoring, backup, and disaster recovery services, helping companies transition from data centers to cloud service providers.
+10+ years across C#/.NET, Node.js, Python, and React. Background spans healthcare
+(HIPAA-compliant systems), data center IaaS automation, and startup product development.
+Recently focused on AI-assisted engineering (Claude Code) for CI/CD pipelines, system specs,
+and migration validation.
 
-## 📚 Langues and Frameworks
-Programing Languages: C#, .net Framework/Core, Python, MS-SQL, Powershell, Redis, Extjs 6.0 Javascript
-Dev Tools: Vmware, Git, NUinit, Jenkins, GitLab, Docker, AzureAD, RabbitMQ, Terraform, Veeam
-Dev Principles: RESTful-API, CI/CD, Agile
+## Skills
 
-## 🔗 Get in touch
-- linkedin: www.linkedin.com/in/lee-mengchieh
+- **Languages:** C#, .NET, JavaScript, Node.js, Python, SQL (MS-SQL), Django, PowerShell
+- **Frontend:** React, ExtJS
+- **Cloud / Platform:** AWS, Azure, AKS, Terraform, Microservices, RabbitMQ
+- **Security / Identity:** Keycloak, Microsoft Entra ID, SSO, RBAC, MFA, HIPAA compliance
+- **AI-Assisted Development:** Claude Code, ChatGPT
+
+## Some things I've built
+
+- [better-auth](https://github.com/jedi0605/better-auth) — auth backend for a multi-clinic
+  management platform; core authentication (login, session, email verification, password reset)
+  via better-auth, with custom clinic-management/invitation tables (Prisma, DB-first)
+- [keycloaksso](https://github.com/jedi0605/keycloaksso) — Keycloak SSO integration (JavaScript)
+- [nodejs-auth0](https://github.com/jedi0605/nodejs-auth0) — Auth0 integration in Node.js
+- [Vanquisher](https://github.com/jedi0605/Vanquisher) — PowerShell-based Hyper-V cluster
+  installation/automation tool
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/lee-mengchieh](https://linkedin.com/in/lee-mengchieh)
